@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f5ef;color:#162f2c;font:15px Arial,sans-serif}
+header{border-bottom:1px solid #dae1d8}main,header div{max-width:1050px;margin:auto;padding:0 24px}
+header div,.title,.caption,.foot,.summary{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header div{height:70px}strong{font-size:23px;letter-spacing:-1px}i{background:#c4f977;color:#154938;padding:3px 10px;border-radius:10px}
+header span,small{font:bold 11px monospace;letter-spacing:1.2px}.title{margin:34px 0 20px}h1,h2,h3{margin:6px 0;letter-spacing:-.045em}
+h1{font-size:40px}h2{font-size:34px}h3{font-size:22px}#report,form{padding:26px 32px;border-radius:22px;margin-bottom:20px}
+#report{background:#103e36;color:white}#report small,.caption span,#axis{color:#99c8b6}.summary{justify-content:flex-start;gap:10%}
+.saving{margin-left:auto;color:#c4f977}.caption{margin:20px 0 12px}.caption span,.foot span{font-size:13px}
+#chart,#axis,.lane{display:grid;grid-template-columns:repeat(24,1fr);gap:5px}#chart{height:126px;align-items:end;border-bottom:1px solid #538375;background:repeating-linear-gradient(#29544c 0 1px,transparent 1px 33.33%)}
+.bar{border-radius:5px 5px 0 0;background:#57988a}.bar.used{background:#c4f977}
+#axis{font:12px monospace;margin:8px 0 17px}.lane{margin-top:6px}.slot{padding:7px 2px;text-align:center;border-radius:6px;font-size:13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:#28584e}
+.lane:last-child .slot{background:#c4f977;color:#103e36;font-weight:bold}
+form{background:white;border:1px solid #dae1d8}form .caption{margin-top:0}
+.row{display:grid;grid-template-columns:2fr repeat(4,1fr) 34px;gap:10px;margin:8px 0}
+label,.headings,.foot span{color:#526b63;font-size:13px}
+input,select,button{border:1px solid #d6dfd7;border-radius:8px;background:white;padding:10px;color:inherit;min-width:0;font:inherit}
+select{margin-left:8px}button{cursor:pointer;font-weight:bold}button:hover{background:#e7f9d8}button[type=submit]{background:#124738;color:white;padding:13px 22px}
+#error{color:#a23614}.foot{margin-top:20px}#report[hidden]{display:none}
+@media(max-width:650px){main{padding:0 10px}#report,form{padding:18px 12px}.summary{gap:12px}small{font-size:9px}h2{font-size:22px}.saving{margin:0}.row{gap:3px;grid-template-columns:1.7fr repeat(4,1fr) 25px}.row>*{font-size:11px;padding:6px 1px}#chart,#axis,.lane{gap:2px}.slot{font-size:10px}header span{display:none}}

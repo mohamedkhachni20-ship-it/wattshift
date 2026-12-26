@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WattShift · Planification carbone</title><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div><strong><i>ϟ</i> WattShift</strong><span>SIMULATEUR &nbsp; / &nbsp; 01</span></div></header>
+<main>
+<section class="title"><div><small>PLANIFICATION CARBONE</small><h1>Fenêtre de calcul</h1></div>
+<label>Prévision simulée <select id="profile"><option>Pic solaire</option><option>Vent nocturne</option><option>Réseau stable</option></select></label></section>
+<section id="report" aria-live="polite">
+<div class="summary"><div><small>ÉMISSIONS ESTIMÉES</small><h2 id="optimized"></h2></div>
+<div><small>AU PLUS TÔT</small><h2 id="early"></h2></div><div class="saving"><small>RÉDUCTION ESTIMÉE</small><h2 id="saving"></h2></div></div>
+<div class="caption"><b>Intensité carbone</b><span>g CO₂e / kWh</span></div>
+<div id="chart"></div><div id="axis"></div>
+<div id="lanes"></div>
+</section>
+<form id="jobs"><div class="caption"><h3>Tâches du serveur</h3><button id="add" type="button">＋ Ajouter</button></div>
+<div class="row headings"><span>Nom</span><span>Durée (h)</span><span>Watts</span><span>Début min.</span><span>Fin max.</span></div>
+<div id="rows"></div><p id="error" role="alert"></p>
+<div class="foot"><span>Un serveur · 24 heures · Données fictives</span><button type="submit">Optimiser le planning ↗</button></div></form>
+</main></body></html>
